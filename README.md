@@ -1,8 +1,16 @@
 # 蓝鲸 ADB 助手（BlueWhaleADB）
 
-面向 **Android 7.0 – Android 16（API 24–36）** 的无线 ADB 调试与投屏客户端，用手机直接管理车机、电视、平板与其他安卓设备。
+![蓝鲸 ADB 助手 Banner](screenshots/banner.png)
 
-> 本仓库仅用于发布正式版 APK、更新日志与问题反馈（Issues）。
+面向 **Android 7.0 – Android 16（API 24–36）** 的原创无线 ADB 调试与投屏客户端，由独立开发者 **[@UtopiaLee](https://github.com/UtopiaLee)** 使用 Kotlin + Jetpack Compose 独立开发维护，用手机直接管理车机、电视、平板与其他安卓设备。
+
+> 📢 **创作者声明 / 入驻爱发电**：本项目已正式入驻爱发电，官方唯一爱发电主页为 **<https://ifdian.net/a/bulewhale>**。本仓库用于发布正式版 APK、更新日志与问题反馈（Issues）。
+
+## 界面预览
+
+| 产品概览 | scrcpy 实时投屏 | 车机/电视工具箱 |
+| :---: | :---: | :---: |
+| ![产品概览](screenshots/01-cover.png) | ![scrcpy 实时投屏](screenshots/03-scrcpy.png) | ![工具箱](screenshots/04-toolbox.png) |
 
 ## 下载与支持
 
